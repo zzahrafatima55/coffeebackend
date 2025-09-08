@@ -1,0 +1,25 @@
+{
+  "name": "coffee-and-code",
+  "version": "1.0.0",
+  "description": "a backend with coffe",
+  "keywords": [
+    "coffe",
+    "backend",
+    "git"
+  ],
+  "homepage": "https://github.com/zzahrafatima55/coffeebackend#readme",
+  "bugs": {
+    "url": "https://github.com/zzahrafatima55/coffeebackend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zzahrafatima55/coffeebackend.git"
+  },
+  "license": "ISC",
+  "author": "fatima",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "whats hould i wrote on test commands"
+  }
+}
